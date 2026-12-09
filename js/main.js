@@ -62,7 +62,7 @@
     const active = item.id === page ? ' aria-current="page"' : '';
     if (!item.sub) return `<li><a href="${item.href}"${active}>${item.label}</a></li>`;
     const sub = item.sub.map(([a, b]) => a === 'label'
-      ? `<li class="sub-label">${b}</li>`
+      ? `<li class="sub-label" data-label="${b}">${b}</li>`
       : `<li><a href="${b}">${a}</a></li>`).join('');
     return `<li class="has-sub"><a href="${item.href}"${active}>${item.label}</a>
       <button class="sub-toggle" aria-label="Vis undermeny for ${item.label}" aria-expanded="false"></button>
