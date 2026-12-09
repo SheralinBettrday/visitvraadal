@@ -56,7 +56,11 @@ p { margin: 0 0 1em; }
 .has-sub:hover .submenu, .has-sub:focus-within .submenu { opacity: 1; visibility: visible; transform: none; }
 .submenu a { display: block; padding: 8px 12px; border-radius: 8px; text-decoration: none; font-size: .93rem; }
 .submenu a:hover { background: var(--c-tint); }
-.submenu .sub-label { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--c-muted); padding: 8px 12px 4px; }
+.submenu .sub-label { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--c-primary); background: var(--c-tint); padding: 7px 12px; border-radius: 8px; margin: 8px 0 4px; }
+.submenu .sub-label:first-child { margin-top: 0; }
+.submenu .sub-label[data-label="Vinter"] { background: #dceaf7; color: #1d4e7a; }
+.submenu .sub-label[data-label="Vår, sommer og høst"] { background: #e2f0d9; color: #2f6b2a; }
+.submenu .sub-label[data-label="Hele året"] { background: #f7e6d2; color: #8a4a12; }
 .nav-actions { display: flex; align-items: center; gap: 12px; }
 .icon-btn { background: none; border: 0; color: inherit; padding: 8px; border-radius: 50%; cursor: pointer; display: grid; place-items: center; }
 .icon-btn:hover { background: rgba(127,127,127,.14); }
