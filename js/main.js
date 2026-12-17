@@ -104,7 +104,7 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 Visit Vrådal · 3853 Vrådal, Telemark</span>
-        <span><a href="#">Personvern</a> · <a href="#">Informasjonskapsler</a></span>
+        <span><a href="personvern.html">Personvern</a> · <a href="personvern.html#informasjonskapsler" data-cookie-settings>Informasjonskapsler</a></span>
       </div>
     </div>`;
   document.body.append(footer);
