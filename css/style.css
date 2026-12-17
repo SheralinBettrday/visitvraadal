@@ -288,3 +288,28 @@ p { margin: 0 0 1em; }
 
 .site-footer .logo-mark { height: 104px; margin-bottom: 8px; }
 @media (max-width: 600px) { .logo-mark, .site-header.is-solid .logo-mark { height: 50px; } }
+
+/* ---------- SAMTYKKEBANNER (js/consent.js) ---------- */
+.cc { position: fixed; right: 20px; bottom: 20px; z-index: 100; width: min(460px, calc(100vw - 32px)); background: var(--c-surface); color: var(--c-ink); border-radius: 18px; box-shadow: 0 18px 50px rgba(10,20,40,.25); }
+.cc[hidden] { display: none; }
+.cc-inner { padding: 22px 22px 20px; max-height: calc(100vh - 40px); overflow-y: auto; }
+.cc h2 { font-size: 1.3rem; color: var(--c-primary); margin-bottom: .4em; }
+.cc p { font-size: .9rem; color: var(--c-muted); margin: 0 0 14px; }
+.cc a { color: var(--c-primary); }
+.cc-prefs { display: grid; gap: 10px; margin-bottom: 14px; }
+.cc-prefs[hidden] { display: none; }
+.cc-row { display: grid; grid-template-columns: 20px 1fr; gap: 10px; align-items: start; font-size: .86rem; color: var(--c-muted); background: var(--c-tint); padding: 10px 12px; border-radius: 12px; cursor: pointer; }
+.cc-row input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--c-primary); }
+.cc-row b { display: block; color: var(--c-ink); font-weight: 600; }
+.cc-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.cc-actions .btn { flex: 1 1 auto; justify-content: center; padding: .7em 1.1em; font-size: .9rem; }
+.cc-actions .btn[hidden] { display: none; }
+.cc-link { background: none; color: var(--c-primary); text-decoration: underline; flex: 0 0 auto !important; }
+.cc-link:hover { transform: none; }
+.map-placeholder { width: 100%; height: 460px; border: 0; border-radius: 18px; background: var(--c-tint); color: var(--c-primary); font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+.map-placeholder span { font-weight: 600; font-size: 1.05rem; background: var(--c-primary); color: #fff; padding: .7em 1.5em; border-radius: 999px; }
+.map-placeholder small { color: var(--c-muted); }
+@media (max-width: 600px) {
+  .cc { right: 16px; bottom: 16px; }
+  .map-placeholder { height: 320px; }
+}
